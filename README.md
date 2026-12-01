@@ -1,20 +1,34 @@
-# YanfuBai/Active-restoration-increased-grassland-ecosystem-multifunctionality
+# Active Restoration and Grassland Ecosystem Multifunctionality
 
-R Scripts
-This code is designed to analyze the recovery of plant, fungal, and bacterial diversity and ecosystem multifunctionality (EMF) across restoration stages using raw data calculations, diversity metrics, statistical models, and visualizations.
+This repository contains the R scripts used for data processing, statistical analyses, and figure generation in the study *Active restoration increased grassland ecosystem multifunctionality*.
 
-Initial_data_calculation_EMF.R Calculating ecosystem multifunctionality (EMF) using the Z-score method from raw data.
+## Code
 
-Initial_data_calculation_Bacterial_community_diversity.R Calculating bacterial community diversity based on Hill numbers from raw data.
+All analysis scripts are located in the `R/` directory.
 
-Initial_data_calculation_Fungal_community_diversity.R Calculating fungal community diversity based on Hill numbers from raw data.
+The main script is `R/run_all.R`, which runs the analyses and generates the corresponding tables and figures.
 
-Initial_data_calculation_Plant_community_diversity.R Calculating plant community diversity based on Hill numbers from raw data.
+## Requirements
 
-Figure2_and_Table_S1.R Calculating recovery indices for plant, fungal, and bacterial diversity and ecosystem functions, and performing linear mixed-effects models to compare recovery across stages. Figure 2. Table S1.
+The analyses were conducted in R 4.5.0.
 
-Figure3_PCoA.R Calculating structural differences in plant, fungal, and bacterial communities and ecosystem functions across restoration stages, and generating PCoA plots and boxplots of structural dispersion. Figure 3.
+Key R packages include `dplyr`, `lme4`, `lmerTest`, `multcomp`, `vegan`, `ape`, `car`, `ggplot2`, and `patchwork`.
 
-Figure4.R Calculating partial correlations between alpha diversity of plants, fungi, and bacteria with ecosystem multifunctionality (EMF) and individual functions. Figure 4.
+## How to Run
 
-Figure5.R Calculating ΔMFRI to identify which functions hinder multifunctional recovery. Figure 5.
+1. Download the corresponding data and reference outputs from Zenodo.
+2. Place the `data/` and `out_reference/` directories in the project root, alongside `R/`.
+3. Set the R working directory to the project root.
+4. Run:
+
+```r
+source("R/run_all.R")
+```
+
+All generated tables and figures will be saved in `out/`. The final verification step compares the numerical outputs with the reference results.
+
+## Data Availability
+
+The data associated with this study will be available on Zenodo.
+
+Zenodo DOI: To be added.
