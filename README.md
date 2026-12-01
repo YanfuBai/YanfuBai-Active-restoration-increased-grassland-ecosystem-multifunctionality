@@ -31,4 +31,4 @@ All generated tables and figures will be saved in `out/`. The final verification
 
 The data associated with this study will be available on Zenodo.
 
-Zenodo DOI: To be added.
+Zenodo DOI: (https://zenodo.org/records/17235813?preview=1&token=eyJhbGciOiJIUzUxMiJ9.eyJpZCI6IjhjYzM1ZjU2LTU4ZjMtNDQ4YS1iN2M0LWU0MWY0MWQ2NjExMiIsImRhdGEiOnt9LCJyYW5kb20iOiJlZDMyNTQwZWZiMmE5ZjA1N2RhYTc2NDAzM2ViZTliOSJ9.864gbn4T5EqVxfcZo9Jx1vlaPuLtaK0CSl-V0zuGxGxNxOZi7WVsK19KMBY1j1dp_DEcshHTKjtiweadQIsT3w)
